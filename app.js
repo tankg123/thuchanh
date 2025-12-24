@@ -13,9 +13,9 @@ app.get("/", (req, res) => {
   res.json({ status: "API Revenue OK" });
 });
 
-app.use("/api/qa", qaRoutes);
+app.use("/api/th", qaRoutes);
 
-const PORT = process.env.PORT || 3004;
+const PORT = process.env.PORT || 3005;
 
 app.listen(PORT, "0.0.0.0", () => {
   console.log(`✅ Server running on port ${PORT}`);
